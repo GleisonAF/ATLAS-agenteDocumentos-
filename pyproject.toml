@@ -1,0 +1,30 @@
+[project]
+name = "atlas"
+version = "0.1.0"
+description = "Assistente de IA para análise e interpretação de documentos"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "certifi>=2025.10.5",
+    "ddgs>=9.6.0",
+    "docling>=2.90.0",
+    "easyocr>=1.7.2",
+    "langchain-community>=0.3.31",
+    "langchain-groq>=0.3.8",
+    "langchain-huggingface>=0.3.1",
+    "langchain-openai>=0.3.35",
+    "langchain-qdrant>=0.2.1",
+    "langchain>=0.3.27",
+    "langgraph-checkpoint-sqlite>=2.0.11",
+    "langgraph>=0.6.9",
+    "markdownify>=1.2.0",
+    "pillow>=10.4.0",
+    "pymongo[srv]>=4.6",
+    "pymupdf>=1.27.2.2",
+    "pyperclip>=1.11.0",
+    "python-dotenv>=1.1.1",
+    "qdrant-client>=1.17.0",
+    "sentence-transformers>=5.4.0",
+    "surya-ocr>=0.17.1",
+    "watchdog>=6.0.0",
+]

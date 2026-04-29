@@ -1,0 +1,43 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# IDE
+.idea/
+
+.mcp.json
+.env
+.claude
+
+# Banco de dados local
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+
+ Modelos e cache do HuggingFace
+.cache/
+*.pth
+*.safetensors
+
+# Pasta de documentos pessoais
+documents/permanent/
+documents/temporary/
+documents/session/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
